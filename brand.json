@@ -1,0 +1,12 @@
+{
+  "brand": "AI 搞點東西",
+  "version": "2.0",
+  "status": "awaiting_original_assets",
+  "guidelines": "BRAND_GUIDELINES.md",
+  "assets": [],
+  "planned_directories": [
+    "logos/static",
+    "logos/animated",
+    "logos/icons"
+  ]
+}
