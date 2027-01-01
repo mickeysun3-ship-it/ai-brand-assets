@@ -1,12 +1,57 @@
 {
   "brand": "AI 搞點東西",
   "version": "2.0",
-  "status": "awaiting_original_assets",
-  "guidelines": "BRAND_GUIDELINES.md",
-  "assets": [],
-  "planned_directories": [
-    "logos/static",
-    "logos/animated",
-    "logos/icons"
-  ]
+  "status": "uploaded_visual_verification_pending",
+  "guidelines": "https://raw.githubusercontent.com/mickeysun3-ship-it/ai-brand-assets/main/BRAND_GUIDELINES.md",
+  "assets": [
+    {
+      "name": "AI_logo_dark_transparent-1.gif",
+      "path": "logos/animated/AI_logo_dark_transparent-1.gif",
+      "url": "https://raw.githubusercontent.com/mickeysun3-ship-it/ai-brand-assets/main/logos/animated/AI_logo_dark_transparent-1.gif",
+      "sha": "35ff3228070cc0eb3f392264a362f8a7a0cb6390",
+      "variant": "dark",
+      "visual_verification": "pending"
+    },
+    {
+      "name": "AI_logo_light_transparent.gif",
+      "path": "logos/animated/AI_logo_light_transparent.gif",
+      "url": "https://raw.githubusercontent.com/mickeysun3-ship-it/ai-brand-assets/main/logos/animated/AI_logo_light_transparent.gif",
+      "sha": "e9a9b29db2b66c83d52c983cb2eb744cd2d563a0",
+      "variant": "light",
+      "visual_verification": "pending"
+    },
+    {
+      "name": "logo_dark.png",
+      "path": "logos/static/logo_dark.png",
+      "url": "https://raw.githubusercontent.com/mickeysun3-ship-it/ai-brand-assets/main/logos/static/logo_dark.png",
+      "sha": "c35d34b4d78034d53d58071135e937f4088feb97",
+      "variant": "dark",
+      "visual_verification": "pending"
+    },
+    {
+      "name": "logo_light.png",
+      "path": "logos/static/logo_light.png",
+      "url": "https://raw.githubusercontent.com/mickeysun3-ship-it/ai-brand-assets/main/logos/static/logo_light.png",
+      "sha": "006bf65ca72c93d9e78a83becaf123809c2ce8f4",
+      "variant": "light",
+      "visual_verification": "pending"
+    },
+    {
+      "name": "logo_dark.svg",
+      "path": "logos/static/logo_dark.svg",
+      "url": "https://raw.githubusercontent.com/mickeysun3-ship-it/ai-brand-assets/main/logos/static/logo_dark.svg",
+      "sha": "8d427a49242884e59b7268a22bd83068ae1bda1e",
+      "variant": "dark",
+      "visual_verification": "pending"
+    },
+    {
+      "name": "logo_light.svg",
+      "path": "logos/static/logo_light.svg",
+      "url": "https://raw.githubusercontent.com/mickeysun3-ship-it/ai-brand-assets/main/logos/static/logo_light.svg",
+      "sha": "1b7423549f1991c1d258b95c98fb1de8680dad16",
+      "variant": "light",
+      "visual_verification": "pending"
+    }
+  ],
+  "notes": "dark/light 為原始檔名標籤，使用前確認背景適用性；精簡圖示原稿尚未確認。"
 }
