@@ -51,7 +51,27 @@
       "sha": "1b7423549f1991c1d258b95c98fb1de8680dad16",
       "variant": "light",
       "visual_verification": "pending"
+    },
+    {
+      "name": "icon_dark.png",
+      "path": "icon_dark.png",
+      "url": "https://raw.githubusercontent.com/mickeysun3-ship-it/ai-brand-assets/main/icon_dark.png",
+      "sha": "32e31ff098c57eff2a7eb81c5da0e0c4055ffbb8",
+      "variant": "dark",
+      "type": "compact",
+      "visual_verification": "verified",
+      "background": "dark"
+    },
+    {
+      "name": "icon_light.png",
+      "path": "icon_light.png",
+      "url": "https://raw.githubusercontent.com/mickeysun3-ship-it/ai-brand-assets/main/icon_light.png",
+      "sha": "33ec87c7a5f73cde083a8ca7d00a5cbd97f8b53c",
+      "variant": "light",
+      "type": "compact",
+      "visual_verification": "verified",
+      "background": "light"
     }
   ],
-  "notes": "dark/light 為原始檔名標籤，使用前確認背景適用性；精簡圖示原稿尚未確認。"
+  "notes": "精簡圖示原稿已確認：icon_dark.png 白黃適用深底，icon_light.png 黑黃適用淺底。其他素材依原登錄狀態。"
 }
